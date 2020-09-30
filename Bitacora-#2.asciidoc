@@ -1,0 +1,6 @@
+Bueno el desafío de esta semana fue crear comandos para mover el duckiebot, para esto complete el template otorgado y para crear más comandos de movimiento seguí el comando asignado a la tecla "W" creando así los comandos básicos de movimiento "W,A,S,D" para mover el duckiebot, también agregue un freno de emergencia asignado a la tecla "V".
+
+Los conceptos vistos en clase fueron útiles, pero no tuve muchos problemas a la hora de crear el código, en donde si aparecieron problemas fue cuando quise probar los comandos, no sabia que hacer, entonces espere al horario de consultas, en donde me ayudaron Gonzalo y Eduardo. Primero configure git, porque aun no lo hacía, y así siguiendo los pasos que me decía Eduardo, me di cuenta que había hecho el fork a la carpeta de capacitaciones y no al duckie-gym, así que realice una vez más el clone en mi pc.
+
+Finalmente pude organizar todo como corresponde, probar mis comandos y subir mis progresos a github realizando los commits correspondientes.
+
