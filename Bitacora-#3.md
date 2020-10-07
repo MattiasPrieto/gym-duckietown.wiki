@@ -1,0 +1,4 @@
+Durante esta semana el desafío, consto de analizar lo que observa el Duckiebot, para así filtrar esta visión e identificar de esta forma a los patos en el mapa encerrándolos en un rectángulo verde en mi caso.
+Comencé el desafío actualizando mi git, después vi el template del código y lo rellene usando las funciones vistas en clase, utilizando el ppt, por ende, fueron muy útiles los conceptos vistos en la capacitación.
+Lo más complejo del desafío fue hacer funcionar el código, ya que, la ventana en donde se veía la imagen filtrada no mostraba nada y estuve mucho tiempo viendo el código, para finalmente darme cuenta de que era solo por los rangos de color amarillo que necesitaban ser muy ajustados, ya que, no lo había hecho desde un principio. Fuera de eso me costo luego poner el rectángulo en la visión del Duckiebot.
+Aprendí a utilizar un poco open cv, y entendí mejor como funciona la visión del Duckiebot.
